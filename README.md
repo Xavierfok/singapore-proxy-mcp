@@ -1,5 +1,7 @@
 # Singapore Proxy MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xavierfok-singapore-proxy-mcp-a58f549f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xavierfok-singapore-proxy-mcp-a58f549f)
+
 **Browse the web as if you were on a Singapore mobile network.** Give Claude, Cursor,
 Cline, or any MCP agent a real Singapore mobile IP (Singtel and M1 carrier networks)
 to fetch pages, search the web with Singapore-localized results, and check geo-locked
